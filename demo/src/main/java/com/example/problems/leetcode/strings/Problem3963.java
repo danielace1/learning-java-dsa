@@ -1,5 +1,7 @@
 package com.example.problems.leetcode.strings;
 
+import java.util.Arrays;
+
 //https://leetcode.com/problems/create-grid-with-exactly-one-path
 public class Problem3963 {
     class Solution {
